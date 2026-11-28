@@ -1,7 +1,7 @@
 package fr.traqueur.crates.commands;
 
 import fr.traqueur.commands.api.arguments.Arguments;
-import fr.traqueur.commands.spigot.Command;
+import fr.traqueur.commands.paper.Command;
 import fr.traqueur.crates.Messages;
 import fr.traqueur.crates.api.CratesPlugin;
 import fr.traqueur.crates.api.managers.CratesManager;
@@ -25,7 +25,8 @@ public class PlaceCrateCommand extends Command<@NotNull CratesPlugin> {
         this.setGameOnly(true);
         this.addArg("crate", Crate.class);
         this.addArg("displayType", DisplayType.class);
-        this.addArg("displayValue", String.class, new EntityTypeTabCompleter());
+        // Infinite: a Brigadier word refuses ':' — an ItemsAdder or namespaced id must still be accepted.
+        this.addArg("displayValue", fr.traqueur.commands.api.arguments.Infinite.class, new EntityTypeTabCompleter());
     }
 
     @Override

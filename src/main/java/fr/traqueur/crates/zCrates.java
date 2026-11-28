@@ -6,7 +6,7 @@ import fr.maxlego08.menu.api.loader.NoneLoader;
 import fr.maxlego08.sarah.DatabaseConnection;
 import fr.maxlego08.sarah.MigrationManager;
 import fr.maxlego08.sarah.RequestHelper;
-import fr.traqueur.commands.spigot.CommandManager;
+import fr.traqueur.commands.paper.CommandManager;
 import fr.traqueur.crates.api.CratesPlugin;
 import fr.traqueur.crates.api.Logger;
 import fr.traqueur.crates.api.managers.CratesManager;

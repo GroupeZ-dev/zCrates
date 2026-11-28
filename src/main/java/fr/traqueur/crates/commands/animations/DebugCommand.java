@@ -1,7 +1,7 @@
 package fr.traqueur.crates.commands.animations;
 
 import fr.traqueur.commands.api.arguments.Arguments;
-import fr.traqueur.commands.spigot.Command;
+import fr.traqueur.commands.paper.Command;
 import fr.traqueur.crates.api.CratesPlugin;
 import fr.traqueur.crates.api.managers.CratesManager;
 import fr.traqueur.crates.api.models.crates.Crate;

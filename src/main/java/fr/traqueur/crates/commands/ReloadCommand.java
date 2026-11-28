@@ -1,7 +1,7 @@
 package fr.traqueur.crates.commands;
 
 import fr.traqueur.commands.api.arguments.Arguments;
-import fr.traqueur.commands.spigot.Command;
+import fr.traqueur.commands.paper.Command;
 import fr.traqueur.crates.api.CratesPlugin;
 import org.bukkit.command.CommandSender;
 import org.jetbrains.annotations.NotNull;

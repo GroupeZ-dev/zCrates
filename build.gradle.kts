@@ -17,7 +17,7 @@ allprojects {
     apply(plugin = "re.alwyn974.groupez.repository")
 
     group = "fr.traqueur"
-    version = "1.2.0"
+    version = "1.3.0"
 
     repositories {
         mavenCentral()
@@ -44,10 +44,13 @@ allprojects {
         compileOnly(files(rootProject.files("libs/zMenu-1.1.1.7.jar")))
 
         /* Libraries */
-        implementation(platform("fr.traqueur.structura:structura-bom:2.2.1"))
-        implementation("fr.traqueur.structura:structura-core")
-        implementation(platform("fr.traqueur.commands:bom:5.3.0"))
-        implementation("fr.traqueur.commands:platform-spigot")
+        implementation(platform("fr.traqueur.structura:structura-bom:2.11.1"))
+        // Structura 2.x declares snakeyaml as a runtime dependency: the server's copy is used, not a
+        // second, unrelocated one in the jar.
+        implementation("fr.traqueur.structura:structura-core") { exclude(group = "org.yaml", module = "snakeyaml") }
+        implementation(platform("fr.traqueur.commands:bom:5.7.0"))
+        // Paper-only plugin: commands go through Paper's Brigadier API (registered in onEnable).
+        implementation("fr.traqueur.commands:platform-paper")
         implementation("fr.maxlego08.sarah:sarah:1.25")
         implementation("org.bstats:bstats-bukkit:3.2.1")
 
